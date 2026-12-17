@@ -2,7 +2,7 @@
 
 Système intelligent de gestion et de contrôle d’une chaudière à eau, basé sur le **PIC16F877A**, programmé en C avec **MikroC** et simulé sous **Proteus ISIS**.
 
-🎯 Notre objectif : améliorer la sécurité, la fiabilité et la gestion énergétique de la chaudière grâce à l’automatisation.
+##🎯 Notre objectif : améliorer la sécurité, la fiabilité et la gestion énergétique de la chaudière grâce à l’automatisation.
 
 ## Fonctionnalités
 
